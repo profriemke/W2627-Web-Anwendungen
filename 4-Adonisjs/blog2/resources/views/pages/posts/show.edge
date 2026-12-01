@@ -12,7 +12,7 @@
     <span>{{ new Date(post.date).toLocaleDateString() }}</span><br>
     <i>{{ post.teaser }}</i>
     <p>{{ post.text}}
-        <br>{{ post.author }}
+        <br>erstellt von: {{ author.first_name }} {{ author.last_name }}
     </p>
     <a href="/">zur Startseite</a>
 </body>
