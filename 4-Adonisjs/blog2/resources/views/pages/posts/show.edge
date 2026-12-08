@@ -15,6 +15,10 @@
         <br>erstellt von: {{ author.first_name }} {{ author.last_name }}
     </p>
     <a href="/">zur Startseite</a>
+    @if(session.get('login'))
+    <a href="/admin/posts/edit/{{ post.id }}">editieren</a>
+    @end
+    @include('partials/footer.edge')
 </body>
 
 </html>

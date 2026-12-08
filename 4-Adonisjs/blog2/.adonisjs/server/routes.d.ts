@@ -5,11 +5,11 @@ type ParamValue = string | number | bigint | boolean
 export type ScannedRoutes = {
   ALL: {
   }
+  POST: {
+  }
   GET: {
   }
   HEAD: {
-  }
-  POST: {
   }
 }
 declare module '@adonisjs/core/types/http' {
